@@ -17,7 +17,7 @@ hl.monitor({
 	output = "eDP-1",
 	mode = "2256x1504@60.00",
 	position = "3840x0",
-	scale = 1.177,
+	scale = 1.33,
 })
 
 hl.monitor({
@@ -59,7 +59,6 @@ local fileManager = "nemo"
 
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 hl.on("hyprland.start", function()
-	hl.exec_cmd("noctalia")
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
@@ -424,7 +423,7 @@ hl.window_rule({
 -- 1Password window
 hl.window_rule({
 	name = "1password-window",
-	match = { class = "^(1password)$" },
+	match = { class = "^(com.onepassword.OnePassword)$" },
 	float = true,
 })
 
