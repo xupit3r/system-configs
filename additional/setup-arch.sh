@@ -110,7 +110,9 @@ yay -Syu --noconfirm --sudoloop --needed \
   swayimg \
   reflector \
   rsync \
-  durdraw
+  durdraw \
+  gnome-keyring \
+  seahorse \
 
 # make sure permissions are good and docker is enabled and running
 sudo usermod -aG docker $USER
